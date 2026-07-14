@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="BARBER HOUSE KYIV — преміальний барбершоп у Києві з чоловічими стрижками, голінням та доглядом." />
+    <meta name="theme-color" content="#0b0b0b" />
+    <meta property="og:title" content="BARBER HOUSE KYIV" />
+    <meta property="og:description" content="Преміальні чоловічі стрижки та догляд у Києві." />
+    <meta property="og:type" content="website" />
+    <title>BARBER HOUSE KYIV</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body data-theme="dark">
+    <div class="loader" aria-hidden="true">
+      <div class="loader__ring"></div>
+    </div>
+
+    <a class="skip-link" href="#main-content">Перейти до контенту</a>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home" aria-label="BARBER HOUSE KYIV">BARBER HOUSE KYIV</a>
+        <button class="nav-toggle" aria-label="Відкрити меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Головна навігація">
+          <a href="#about">Про нас</a>
+          <a href="#services">Послуги</a>
+          <a href="#barbers">Майстри</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#contact">Контакти</a>
+          <button class="theme-toggle" type="button" aria-label="Перемикнути тему">
+            <span class="theme-toggle__icon">☀</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="home">
+        <div class="hero__overlay"></div>
+        <div class="container hero__content reveal">
+          <p class="eyebrow">Київ · преміальний барбершоп</p>
+          <h1>BARBER HOUSE KYIV</h1>
+          <p class="hero__subtitle">Преміальні чоловічі стрижки та догляд.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#booking">Записатися</a>
+            <a class="btn btn--secondary" href="#gallery">Наші роботи</a>
+          </div>
+          <div class="hero__highlights">
+            <span>Преміальні засоби</span>
+            <span>Індивідуальний підхід</span>
+            <span>Розклад під вас</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="container split-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Про нас</p>
+            <h2>Точність, стиль та затишок, які відчуваються з першого візиту.</h2>
+            <p>BARBER HOUSE KYIV — це простір, де чоловіча краса поєднується з преміальним сервісом. Ми створюємо образи, які підкреслюють характер, риси обличчя та ваш стиль. У нас працюють майстри з багаторічним досвідом, які працюють з уважністю до кожної деталі й не лише підстригають, а й створюють відчуття комфорту.</p>
+            <p>Нас обирають за уважне ставлення, чистий простір, якісні засоби та атмосферу, в якій хочеться повертатися знову.</p>
+          </div>
+          <div class="about__card reveal">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80" alt="Майстер працює з клієнтом у барбершопі" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Послуги</p>
+            <h2>Кожна послуга — як персональний ритуал.</h2>
+          </div>
+          <div class="cards-grid">
+            <article class="service-card reveal">
+              <div class="service-card__icon">✂</div>
+              <h3>Чоловіча стрижка</h3>
+              <p>Сучасна стрижка з урахуванням форми обличчя та стилю.</p>
+              <div class="service-card__meta"><span>1.5 год</span><strong>1800 ₴</strong></div>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon">🧔</div>
+              <h3>Стрижка бороди</h3>
+              <p>Чітка форма, догляд та довершений вигляд бороди.</p>
+              <div class="service-card__meta"><span>45 хв</span><strong>900 ₴</strong></div>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon">✨</div>
+              <h3>Комплекс</h3>
+              <p>Стрижка + борода + гоління для бездоганного образу.</p>
+              <div class="service-card__meta"><span>2 год</span><strong>2600 ₴</strong></div>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon">🪒</div>
+              <h3>Гоління</h3>
+              <p>Класичне гоління лезом із теплими компресами.</p>
+              <div class="service-card__meta"><span>40 хв</span><strong>1100 ₴</strong></div>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon">👦</div>
+              <h3>Дитяча стрижка</h3>
+              <p>Ніжна та безпечна стрижка для юних клієнтів.</p>
+              <div class="service-card__meta"><span>30 хв</span><strong>950 ₴</strong></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section barbers" id="barbers">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Наші майстри</p>
+            <h2>Професіонали, які створюють образ з точністю та стилем.</h2>
+          </div>
+          <div class="cards-grid">
+            <article class="barber-card reveal">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80" alt="Майстер Артем" />
+              <div class="barber-card__body">
+                <h3>Артем</h3>
+                <p>7 років досвіду</p>
+                <span>Сучасні стрижки</span>
+                <div class="barber-card__rating">★★★★★ 4.9</div>
+                <a class="btn btn--secondary" href="#booking">Записатися</a>
+              </div>
+            </article>
+            <article class="barber-card reveal">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80" alt="Майстер Максим" />
+              <div class="barber-card__body">
+                <h3>Максим</h3>
+                <p>5 років досвіду</p>
+                <span>Класичне гоління</span>
+                <div class="barber-card__rating">★★★★★ 4.8</div>
+                <a class="btn btn--secondary" href="#booking">Записатися</a>
+              </div>
+            </article>
+            <article class="barber-card reveal">
+              <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=800&q=80" alt="Майстер Денис" />
+              <div class="barber-card__body">
+                <h3>Денис</h3>
+                <p>9 років досвіду</p>
+                <span>Преміальні форми</span>
+                <div class="barber-card__rating">★★★★★ 5.0</div>
+                <a class="btn btn--secondary" href="#booking">Записатися</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section booking" id="booking">
+        <div class="container split-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Онлайн-бронювання</p>
+            <h2>Забронюйте візит за 2 хвилини.</h2>
+            <p>Заповніть форму — ми зв’яжемося з вами впродовж години.</p>
+          </div>
+          <form class="booking-form reveal" novalidate>
+            <label>
+              <span>Ім'я</span>
+              <input type="text" name="name" required placeholder="Олександр" />
+            </label>
+            <label>
+              <span>Телефон</span>
+              <input type="tel" name="phone" id="phone" inputmode="tel" placeholder="+380" maxlength="13" required />
+              <small class="field-message" id="phone-message"></small>
+            </label>
+            <label>
+              <span>Барбер</span>
+              <select name="barber" required>
+                <option value="">Оберіть майстра</option>
+                <option>Артем</option>
+                <option>Максим</option>
+                <option>Денис</option>
+              </select>
+            </label>
+            <label>
+              <span>Послуга</span>
+              <select name="service" required>
+                <option value="">Оберіть послугу</option>
+                <option>Чоловіча стрижка</option>
+                <option>Стрижка бороди</option>
+                <option>Комплекс</option>
+                <option>Гоління</option>
+                <option>Дитяча стрижка</option>
+              </select>
+            </label>
+            <label>
+              <span>Дата</span>
+              <input type="date" name="date" required />
+            </label>
+            <label>
+              <span>Час</span>
+              <input type="time" name="time" required />
+            </label>
+            <button class="btn btn--primary" type="submit">Забронювати</button>
+            <p class="form-success" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Галерея</p>
+            <h2>Деталі, які створюють преміальну атмосферу.</h2>
+          </div>
+          <div class="gallery-grid">
+            <button class="gallery-item reveal" type="button" data-lightbox="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1200&q=80" aria-label="Переглянути фото стрижки">
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80" alt="Чоловіча стрижка" />
+              <span>Стрижки</span>
+            </button>
+            <button class="gallery-item reveal" type="button" data-lightbox="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80" aria-label="Переглянути фото бороди">
+              <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=80" alt="Борода" />
+              <span>Борода</span>
+            </button>
+            <button class="gallery-item reveal" type="button" data-lightbox="https://images.unsplash.com/photo-1532710093739-9470acff8e28?auto=format&fit=crop&w=1200&q=80" aria-label="Переглянути фото інтер'єру">
+              <img src="https://images.unsplash.com/photo-1532710093739-9470acff8e28?auto=format&fit=crop&w=900&q=80" alt="Інтер'єр барбершопу" />
+              <span>Інтер'єр</span>
+            </button>
+            <button class="gallery-item reveal" type="button" data-lightbox="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=1200&q=80" aria-label="Переглянути фото майстра за роботою">
+              <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=900&q=80" alt="Майстер працює" />
+              <span>Майстри</span>
+            </button>
+            <button class="gallery-item reveal" type="button" data-lightbox="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80" aria-label="Переглянути фото преміальної атмосфери">
+              <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Преміальна атмосфера" />
+              <span>Атмосфера</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section before-after" id="before-after">
+        <div class="container split-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">До / Після</p>
+            <h2>Перетворення, які говорять самі за себе.</h2>
+            <p>Змінюємо не лише зачіску, а й впевненість у собі.</p>
+          </div>
+          <div class="compare reveal">
+            <div class="compare__image compare__image--before"></div>
+            <div class="compare__image compare__image--after"></div>
+            <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Порівняння до і після" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="reviews">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Відгуки</p>
+            <h2>Клієнти обирають нас за враження та результат.</h2>
+          </div>
+          <div class="reviews-slider reveal">
+            <button class="slider-btn" type="button" data-direction="prev" aria-label="Попередній відгук">←</button>
+            <div class="review-card active">
+              <p>«Нарешті знайшов місце, де не просто підстригають, а й чують мої побажання. Відчув себе по-справжньому VIP.»</p>
+              <strong>Олексій М.</strong>
+              <span>Київ · Комплекс</span>
+            </div>
+            <div class="review-card">
+              <p>«Преміальний сервіс, дотепний стиль та навіть запах засобів — все на найвищому рівні. Рекомендую!»</p>
+              <strong>Ігор П.</strong>
+              <span>Київ · Гоління</span>
+            </div>
+            <div class="review-card">
+              <p>«Працюю з ними вже півроку. Завжди залишаюсь у захваті від деталізації та атмосфери.»</p>
+              <strong>Микола К.</strong>
+              <span>Київ · Стрижка бороди</span>
+            </div>
+            <button class="slider-btn" type="button" data-direction="next" aria-label="Наступний відгук">→</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pricing" id="pricing">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Ціни</p>
+            <h2>Прозорі тарифи для кожного стилю.</h2>
+          </div>
+          <div class="pricing-table reveal">
+            <div class="pricing-row pricing-row--featured">
+              <span>Комплекс</span>
+              <strong>2600 ₴</strong>
+              <small>Стрижка + борода + гоління</small>
+            </div>
+            <div class="pricing-row">
+              <span>Чоловіча стрижка</span>
+              <strong>1800 ₴</strong>
+              <small>90 хв</small>
+            </div>
+            <div class="pricing-row">
+              <span>Стрижка бороди</span>
+              <strong>900 ₴</strong>
+              <small>45 хв</small>
+            </div>
+            <div class="pricing-row">
+              <span>Гоління</span>
+              <strong>1100 ₴</strong>
+              <small>40 хв</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section why-us" id="why-us">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Чому ми</p>
+            <h2>Комфорт, техніка та впевненість в одному місці.</h2>
+          </div>
+          <div class="cards-grid">
+            <article class="info-card reveal">
+              <h3>7 років досвіду</h3>
+              <p>Майстри працюють з точністю, яка впізнається з першого погляду.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3>2000+ клієнтів</h3>
+              <p>Велика база задоволених клієнтів, які повертаються знову.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3>Професійні майстри</h3>
+              <p>Спеціалізуємось на сучасних та класичних чоловічих образах.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3>Преміальні засоби</h3>
+              <p>Використовуємо продукцію, яка дбає про волосся та шкіру.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3>Індивідуальний підхід</h3>
+              <p>Кожен образ підбираємо з урахуванням стилю та ритму життя.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section stats">
+        <div class="container stats-grid">
+          <div class="stat reveal">
+            <h3 data-count="2000">0+</h3>
+            <p>Клієнтів</p>
+          </div>
+          <div class="stat reveal">
+            <h3 data-count="7">0</h3>
+            <p>Років</p>
+          </div>
+          <div class="stat reveal">
+            <h3 data-count="4.9">0</h3>
+            <p>Рейтинг</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Відповіді на найпоширеніші питання.</h2>
+          </div>
+          <div class="faq-list reveal">
+            <details open>
+              <summary>Чи можна записатися в день візиту?</summary>
+              <p>Так, якщо є вільні слоти — ми підтвердимо бронювання в найкоротший термін.</p>
+            </details>
+            <details>
+              <summary>Чи є можливість змінити запис?</summary>
+              <p>Так, бронювання можна перенести або скасувати заздалегідь через телефон або повідомлення.</p>
+            </details>
+            <details>
+              <summary>Чи працюєте ви з дітьми?</summary>
+              <p>Так, ми пропонуємо безпечні стрижки для дітей у доброзичливій атмосфері.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section promotion">
+        <div class="container promotion-banner reveal">
+          <div>
+            <p class="eyebrow">Акція</p>
+            <h2>−20% для нових клієнтів</h2>
+            <p>Перший візит — з особливою знижкою на комплекс.</p>
+          </div>
+          <div class="countdown" aria-label="Таймер акції">
+            <div><strong id="days">00</strong><span>Днів</span></div>
+            <div><strong id="hours">00</strong><span>Годин</span></div>
+            <div><strong id="minutes">00</strong><span>Хвилин</span></div>
+            <div><strong id="seconds">00</strong><span>Секунд</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="container split-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Контакти</p>
+            <h2>Ласкаво просимо до BARBER HOUSE KYIV.</h2>
+            <ul class="contact-list">
+              <li>📍 Київ, вул. Хрещатик, 12</li>
+              <li>📞 +380 50 123 45 67</li>
+              <li>🕒 Пн–Сб: 10:00–20:00, Нд: за попереднім записом</li>
+            </ul>
+          </div>
+          <div class="map-card reveal">
+            <iframe title="Карта Києва" src="https://www.google.com/maps?q=Kyiv%20Khreshchatyk%2012&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 BARBER HOUSE KYIV</p>
+        <p>Демонстраційний проєкт, створений для портфоліо.</p>
+        <p>Designed & Developed by Back1v</p>
+      </div>
+    </footer>
+
+    <a class="floating-btn" href="#booking" aria-label="Записатися онлайн">✂</a>
+    <button class="back-to-top" type="button" aria-label="Повернутися нагору">↑</button>
+
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Збільшене зображення">
+      <button class="lightbox__close" type="button" aria-label="Закрити">×</button>
+      <img src="" alt="" />
+    </div>
+  </body>
+</html>
